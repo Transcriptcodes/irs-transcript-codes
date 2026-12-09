@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IRS Transcript Code Lookup</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<main class="app">
+  <header class="top">
+    <img src="icons/icon48.png" alt="" width="28" height="28">
+    <div>
+      <h1>IRS Code Lookup</h1>
+      <p class="sub">Transcript codes and IRS notices in plain English</p>
+    </div>
+  </header>
+
+  <label class="sr" for="q">Search a code, notice or word</label>
+  <textarea id="q" rows="2" placeholder="Type a code (846), a notice (CP2000), or paste lines from your transcript" autofocus></textarea>
+
+  <div id="chips" class="chips" aria-label="Common codes"></div>
+  <p id="status" class="status" role="status" aria-live="polite"></p>
+  <ul id="results" class="results"></ul>
+
+  <footer class="foot">
+    <p>Independent tool by <a href="https://transcriptcodes.com/" target="_blank" rel="noopener">TranscriptCodes.com</a>. Not affiliated with the IRS. General information, not tax advice.</p>
+    <p class="links"><a href="https://transcriptcodes.com/tools/transcript-decoder" target="_blank" rel="noopener">Full transcript decoder</a> · <a href="https://transcriptcodes.com/codes/" target="_blank" rel="noopener">All codes</a> · <a href="https://transcriptcodes.com/privacy" target="_blank" rel="noopener">Privacy</a></p>
+  </footer>
+</main>
+<script src="data.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>
