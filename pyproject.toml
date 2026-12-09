@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "irs-transcript-codes"
+version = "1.0.0"
+description = "IRS transcript codes (150, 570, 846, 971) and IRS notices (CP2000, CP14, 5071C) explained in plain English."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE", "DATA_LICENSE.md"]
+authors = [{ name = "TranscriptCodes", email = "hello@transcriptcodes.com" }]
+keywords = ["irs", "tax", "transcript", "transaction codes", "cp2000", "irs notices", "refund"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Topic :: Office/Business :: Financial :: Accounting",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://transcriptcodes.com"
+Documentation = "https://transcriptcodes.com/codes/"
+Source = "https://github.com/transcriptcodes/irs-transcript-codes"
+"Transcript decoder" = "https://transcriptcodes.com/tools/transcript-decoder"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+irs_transcript_codes = ["data.json"]
